@@ -199,6 +199,16 @@ const posts = [
       "Homes that sell in Orange County are still going in under a month, but the rest are sitting longer. Here is what to check before you relist and your three real options.",
     featured: false,
   },
+    {
+    slug: "how-to-sell-house-fast-southern-california",
+    tag: "Seller Tips",
+    date: "November 30, 2026",
+    readTime: "7 min read",
+    title: "How to Sell Your House Fast in Southern California",
+    excerpt:
+      "The median home sale in California takes 60 days from listing to close. When time is not on your side, that timeline is a problem. Here is what actually controls how fast your home sells in 2026 and what your real options are.",
+    featured: false,
+  },
 ];
 
 export default function BlogPage() {
