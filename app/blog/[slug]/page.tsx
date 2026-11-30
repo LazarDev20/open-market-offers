@@ -970,7 +970,6 @@ const articles: Record<string, {
   `,
   },
 };
-  };
 
 export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
   const article = articles[params.slug];
