@@ -919,6 +919,108 @@ const articles: Record<string, {
         <p className="text-xs text-gray-400 mt-10 italic">This article is for informational purposes only and does not constitute legal, tax, or financial advice. Please consult a licensed California real estate attorney regarding your specific situation. Open Market Offers operates under a licensed California real estate agent.</p>
       </div>
     ),
+  "how-to-sell-house-fast-southern-california": {
+  title: "How to Sell Your House Fast in Southern California",
+  date: "November 30, 2026",
+  readTime: "7 min read",
+  tag: "Seller Tips",
+  content: `
+    <p>If you need to sell your house fast in Southern California, the timeline you are working against is not short. The median home sale in California takes about 60 days from listing to close — 33 days to find a buyer, then another 27 days in escrow. In Los Angeles, the median days on market alone hit 69 days in early 2026. That is two to three months before you see a single dollar.</p>
+
+    <p>When time is not on your side, that timeline is a problem. Here is what actually controls how fast your home sells, and what your real options are.</p>
+
+    <h2>Why Homes Sit on the Market Longer in 2026</h2>
+
+    <p>The Southern California market shifted in 2026. There are an estimated 43 percent more sellers than buyers nationally, inventory is up, and buyers have more leverage than they have had since before the pandemic. Rising repair costs and longer negotiation cycles are pushing more sellers toward alternatives to the traditional listing process.</p>
+
+    <p>That does not mean your home cannot sell quickly on the MLS. It means you need to know what you are doing, and you need realistic expectations about what fast actually looks like right now.</p>
+
+    <h2>The Full Timeline If You List on the MLS</h2>
+
+    <p>Here is what a traditional sale looks like in Southern California in 2026:</p>
+
+    <ul>
+      <li>Pre-listing preparation (repairs, staging, photography): 2 to 6 weeks</li>
+      <li>Active days on market before an offer: 25 to 69 days depending on county and price point</li>
+      <li>Escrow and closing: 30 to 45 days after an accepted offer</li>
+    </ul>
+
+    <p>Total: 3 to 5 months from the day you decide to sell to the day you close. That assumes no deal falls out of escrow, no lender delays, and no buyer contingency problems.</p>
+
+    <p>Orange County runs faster than LA County. San Diego runs competitive. Riverside and San Bernardino have slowed more than the coastal markets. Your specific city and price point matter more than the statewide average.</p>
+
+    <h2>What Makes a Home Sell Fast on the Open Market</h2>
+
+    <p>Price is the single biggest factor. Homes that sit are almost always overpriced relative to what buyers can find nearby. In a market with more inventory, buyers have no urgency to stretch on a home that is priced at the high end.</p>
+
+    <p>Condition is second. Buyers with conventional financing cannot purchase a home with significant deferred maintenance if it does not appraise or pass inspection. Lenders will not fund those deals. If your home needs work, your buyer pool shrinks to cash buyers and investors regardless of how you sell it.</p>
+
+    <p>Presentation matters for speed. Homes with professional photography sell faster. Homes that are clean, decluttered, and staged — even lightly — attract more serious buyers faster. This is not optional if you want to move quickly on the MLS.</p>
+
+    <h2>Selling As-Is to a Cash Buyer</h2>
+
+    <p>If you do not have time for repairs, staging, and 60-plus days on the market, selling directly to a cash buyer is the other path. Here is how the timeline compares:</p>
+
+    <ul>
+      <li>Cash offer: typically within 24 to 48 hours of your first conversation</li>
+      <li>No repairs, no showings, no open houses</li>
+      <li>Closing: as fast as 7 to 14 days, or on a date you choose</li>
+    </ul>
+
+    <p>The tradeoff is price. A cash buyer is taking on the carrying costs, repair risk, and resale uncertainty that a retail buyer does not. Their offer will reflect that. How much of a discount depends on the condition of your home and the current market in your specific area.</p>
+
+    <p>What cash buyers offer that the MLS does not is certainty. No financing contingencies. No appraisal. No buyer backing out three weeks into escrow because their lender changed the terms. When a cash buyer commits, the deal closes.</p>
+
+    <h2>Who Cash Buyers Are Right For</h2>
+
+    <p>Selling to a cash buyer makes the most sense when one or more of these applies:</p>
+
+    <ul>
+      <li>You need to close by a specific date — a job relocation, a divorce settlement, an estate deadline</li>
+      <li>Your home needs major repairs and you cannot or do not want to fund them</li>
+      <li>You are behind on mortgage payments or facing foreclosure and need to close before a trustee sale date</li>
+      <li>You inherited the property and want to settle the estate without a drawn-out listing process</li>
+      <li>You are an out-of-state owner and cannot manage showings, contractors, or the logistics of a traditional sale</li>
+      <li>Your home has unpermitted work, fire damage, foundation issues, or other problems that make conventional financing unlikely</li>
+    </ul>
+
+    <p>If none of those apply and your home is in good condition, listing on the MLS with a strong agent will almost always net you more money. The question is whether the extra time and effort are worth it given your situation.</p>
+
+    <h2>How to Vet a Cash Buyer in Southern California</h2>
+
+    <p>Not every company that calls itself a cash buyer operates the same way. Before you sign anything, ask these questions:</p>
+
+    <ul>
+      <li>Are you the actual buyer, or will you assign this contract to someone else? Assignment contracts are legal in California, but you should know who is actually closing.</li>
+      <li>Can you show proof of funds?</li>
+      <li>What is your earnest money deposit, and what happens if you cancel?</li>
+      <li>Is there an inspection contingency that lets you retrade the price after you are in escrow?</li>
+    </ul>
+
+    <p>That last question is critical. Some cash buyers use a low initial offer to get you into escrow, then reduce the price after their inspection. This is called a retrade. Get the inspection period and any price reduction rights spelled out in writing before you sign.</p>
+
+    <h2>Your Options Side by Side</h2>
+
+    <p>Here is a simple comparison to help you decide:</p>
+
+    <ul>
+      <li><strong>List on the MLS:</strong> Higher price potential, 3 to 5 month timeline, requires prep and repairs, subject to financing and appraisal</li>
+      <li><strong>Sell to a cash buyer:</strong> Below market offer, 7 to 21 day close, no repairs or showings, guaranteed close</li>
+      <li><strong>Open market platform (like Open Market Offers):</strong> Competitive cash offer plus the option to list on the MLS if the number does not work, so you can compare both paths before you commit</li>
+    </ul>
+
+    <h2>What to Do First</h2>
+
+    <p>Before you call anyone, know your number. What do you owe on the property? What repairs does it actually need and what would they cost? What would it sell for in its current condition versus fully repaired? Those three numbers tell you which path makes financial sense.</p>
+
+    <p>If you are in Southern California and want both numbers before you decide, we can give you a cash offer and walk you through what an open market listing would realistically look like for your home. No pressure, no obligation.</p>
+
+    <p>Call or text us at (714) 916-2720 or submit your address below and we will follow up within 24 hours.</p>
+
+    <hr />
+    <p><em>This article is for informational purposes only and does not constitute legal, tax, or financial advice. Real estate transactions involve complex legal and financial considerations. Consult a qualified professional before making any decisions. Open Market Offers operates under a licensed California real estate agent.</em></p>
+  `,
+},    
   },
   };
 
