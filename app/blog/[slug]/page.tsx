@@ -925,9 +925,10 @@ const articles: Record<string, {
     title: "How to Sell Your House Fast in Southern California",
     date: "November 30, 2026",
     readTime: "7 min read",
-    tag: "Seller Tips",
-    content: `
-    <p>If you need to sell your house fast in Southern California, the timeline you are working against is not short. The median home sale in California takes about 60 days from listing to close — 33 days to find a buyer, then another 27 days in escrow. In Los Angeles, the median days on market alone hit 69 days in early 2026. That is two to three months before you see a single dollar.</p>
+    tag: "Seller Tips", 
+    content: (
+     <div className="space-y-6 text-gray-600 leading-relaxed font-light text-[15px]">
+      <p>If you need to sell your house fast in Southern California, the timeline you are working against is not short. The median home sale in California takes about 60 days from listing to close — 33 days to find a buyer, then another 27 days in escrow. In Los Angeles, the median days on market alone hit 69 days in early 2026. That is two to three months before you see a single dollar.</p>
     <p>When time is not on your side, that timeline is a problem. Here is what actually controls how fast your home sells, and what your real options are.</p>
     <h2>Why Homes Sit on the Market Longer in 2026</h2>
     <p>The Southern California market shifted in 2026. There are an estimated 43 percent more sellers than buyers nationally, inventory is up, and buyers have more leverage than they have had since before the pandemic. Rising repair costs and longer negotiation cycles are pushing more sellers toward alternatives to the traditional listing process.</p>
@@ -968,7 +969,8 @@ const articles: Record<string, {
     <p>Call or text us at (714) 916-2720 or submit your address below and we will follow up within 24 hours.</p>
     <hr />
     <p><em>This article is for informational purposes only and does not constitute legal, tax, or financial advice. Real estate transactions involve complex legal and financial considerations. Consult a qualified professional before making any decisions. Open Market Offers operates under a licensed California real estate agent.</em></p>
-  `,
+        </div>
+    ),
   },
 };
 
