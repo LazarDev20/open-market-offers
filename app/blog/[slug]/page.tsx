@@ -918,7 +918,7 @@ const articles: Record<string, {
 
         <p className="text-xs text-gray-400 mt-10 italic">This article is for informational purposes only and does not constitute legal, tax, or financial advice. Please consult a licensed California real estate attorney regarding your specific situation. Open Market Offers operates under a licensed California real estate agent.</p>
       </div>
-  `,
+  ),
   },
     "how-to-sell-house-fast-southern-california": {
     title: "How to Sell Your House Fast in Southern California",
