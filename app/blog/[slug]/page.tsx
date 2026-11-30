@@ -952,7 +952,24 @@ const articles: Record<string, {
       <li>Closing: as fast as 7 to 14 days, or on a date you choose</li>
     </ul>
     <p>The tradeoff is price. A cash buyer is taking on the carrying costs, repair risk, and resale uncertainty that a retail buyer does not. You will not get full market value. What you get is certainty and speed.</p>
-    <p>What cash buyers offer that the MLS does not is certainty. No financing contingencies. No appraisal. No buyer backing out three weeks into escrow because
+    <p>What cash buyers offer that the MLS does not is certainty. No financing contingencies. No appraisal. No buyer backing out three weeks into escrow because their lender changed the terms. If you need to close, you close.</p>
+    <h2>Who Cash Buyers Are Right For</h2>
+    <p>Selling to a cash buyer makes the most sense when one or more of these applies:</p>
+    <ul>
+      <li>You need to close by a specific date</li>
+      <li>Your home needs major repairs you cannot fund</li>
+      <li>You are behind on mortgage payments or facing foreclosure</li>
+      <li>You inherited the property and want a fast close</li>
+      <li>You are an out-of-state owner</li>
+      <li>Your home has unpermitted work, fire damage, or foundation issues</li>
+    </ul>
+    <p>If none of those apply, listing on the MLS will almost always net you more money.</p>
+    <p>Call or text us at (714) 916-2720 or submit your address below and we will follow up within 24 hours.</p>
+    <hr />
+    <p><em>This article is for informational purposes only and does not constitute legal, tax, or financial advice. Real estate transactions involve complex legal and financial considerations. Consult a qualified professional before making any decisions. Open Market Offers operates under a licensed California real estate agent.</em></p>
+  `,
+  },
+};
   };
 
 export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
