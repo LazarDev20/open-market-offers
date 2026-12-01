@@ -972,6 +972,103 @@ const articles: Record<string, {
         </div>
     ),
   },
+    "help-with-mortgage-payments-california": {
+    tag: "Foreclosure",
+    date: "December 1, 2026",
+    readTime: "8 min read",
+    title: "Help With Mortgage Payments in California: What to Do If You Can't Pay in 2026",
+    intro:
+      "Behind on your mortgage in California, or about to be? Here are the free help options, the deadlines that protect you, the scams to avoid, and when selling makes sense.",
+    content: (
+      <div className="space-y-6 text-gray-600 leading-relaxed font-light text-[15px]">
+        <p>If you are searching for help with your mortgage, you are far from alone. Searches for help with mortgage payments have climbed to record levels, including here in California, and mortgage delinquencies have been rising for more than a year.</p>
+        <p>The good news is that you have more options and more legal protection than most homeowners realize, and the best help is free. No pressure, no pitch. Here is what to do first, the help available to you, how much time California law gives you, and when selling is the right call.</p>
+
+        <div className="bg-gray-50 border border-gray-200 rounded-xl p-6 my-8">
+          <h4 className="font-display text-xl text-gray-900 mb-2">The short answer</h4>
+          <p className="text-gray-600 text-sm">Call your mortgage servicer as soon as you know you cannot make a payment, and contact a free HUD-approved housing counselor at (800) 569-4287. Apply for help early. If you submit a complete application within 120 days of your first missed payment, your servicer cannot begin foreclosure until your application has been addressed.</p>
+        </div>
+
+        <h2 className="font-display text-2xl font-normal text-gray-900 mt-10 mb-2">Why so many Californians are searching for mortgage help right now</h2>
+        <p>Mortgage stress is rising. In its first-quarter 2026 survey, the Mortgage Bankers Association reported delinquencies up from a year earlier, driven mostly by FHA and VA loans. FHA foreclosure inventory reached its highest level since late 2018.</p>
+        <p>Higher borrowing costs make it harder to refinance your way out. The average 30-year mortgage rate was 7.28% as of November 19, 2026, according to Freddie Mac.</p>
+
+        <h2 className="font-display text-2xl font-normal text-gray-900 mt-10 mb-2">What to do first if you can&apos;t pay your mortgage</h2>
+        <ol className="list-decimal pl-6 space-y-2 my-4">
+          <li><strong className="font-medium text-gray-900">Call your mortgage servicer now.</strong> The number is on your monthly statement. Tell them why you cannot pay and ask what options are available. Do not wait until you have missed several payments.</li>
+          <li><strong className="font-medium text-gray-900">Talk to a free HUD-approved housing counselor.</strong> Call (800) 569-4287 or use the Find a Housing Counselor tool at consumerfinance.gov. Counselors help you understand your options and work with your servicer at no cost.</li>
+          <li><strong className="font-medium text-gray-900">Submit a complete application for help.</strong> Send every document your servicer asks for, keep copies, and write down the date you sent them. The earlier you apply, the more protection you have.</li>
+          <li><strong className="font-medium text-gray-900">Never stop paying on a stranger&apos;s advice.</strong> The Consumer Financial Protection Bureau warns that being told to stop paying your mortgage is a sign of a scam.</li>
+        </ol>
+
+        <h2 className="font-display text-2xl font-normal text-gray-900 mt-10 mb-2">Mortgage help options available in 2026</h2>
+        <p>Your servicer decides which options you qualify for based on your loan type and your hardship. These are the most common.</p>
+        <p><strong className="font-medium text-gray-900">Forbearance.</strong> A temporary pause or reduction in payments for homeowners facing a short-term hardship. The missed amount still has to be repaid later.</p>
+        <p><strong className="font-medium text-gray-900">Repayment plan.</strong> You pay your regular payment plus part of the past-due amount each month until you are caught up. Freddie Mac repayment plans can run up to 12 months.</p>
+        <p><strong className="font-medium text-gray-900">Payment deferral.</strong> Your missed payments move to the end of the loan, and your regular monthly payment stays the same.</p>
+        <p><strong className="font-medium text-gray-900">Loan modification.</strong> A permanent change to your loan terms, such as a longer term or lower rate. For Fannie Mae and Freddie Mac loans, the Flex Modification targets a 20% reduction in principal and interest for eligible borrowers.</p>
+        <p><strong className="font-medium text-gray-900">FHA loans.</strong> FHA&apos;s partial claim can cover missed payments with a zero-interest second loan secured by your home. FHA generally requires you to complete a three-month trial payment plan before a permanent option is finalized.</p>
+        <p><strong className="font-medium text-gray-900">VA loans.</strong> The VA launched a new Partial Claim Program on June 15, 2026. It brings a delinquent VA loan current without changing your interest rate, and the amount is repaid without interest when you sell, refinance, or pay off the loan. Veterans who cannot reach a resolution with their servicer can call the VA at 877-827-3702, option 6.</p>
+
+        <h2 className="font-display text-2xl font-normal text-gray-900 mt-10 mb-2">Is there a California mortgage relief program in 2026?</h2>
+        <p>The two main state programs are closed to new applicants. The California Mortgage Relief Program, which used federal funds to cover missed payments, ran from 2021 to 2025. The CalAssist Mortgage Fund, which helped homeowners whose homes were destroyed or severely damaged in disasters like the 2025 Los Angeles fires, stopped accepting new applications on November 3, 2026.</p>
+        <p>Check the California Housing Finance Agency (CalHFA) website for new programs, and ask a housing counselor what is available in your county.</p>
+
+        <h2 className="font-display text-2xl font-normal text-gray-900 mt-10 mb-2">How long before foreclosure in California?</h2>
+        <p>California foreclosures follow a set timeline, and you have rights at every step.</p>
+        <ul className="list-disc pl-6 space-y-2 my-4">
+          <li>Federal rules generally prevent your servicer from starting foreclosure until you are more than 120 days behind.</li>
+          <li>Your servicer must contact you, or make the required attempts, at least 30 days before recording a Notice of Default.</li>
+          <li>After the Notice of Default is recorded, you have three months to bring the loan current.</li>
+          <li>The sale date cannot be earlier than three months and 20 days after the Notice of Default is recorded.</li>
+          <li>You can still reinstate the loan by paying the past-due amount and fees up to five business days before the sale.</li>
+        </ul>
+        <p>All told, the earliest a California foreclosure sale can happen is roughly 230 days after you fall behind, and many take longer. If you already have a Notice of Default, <a href="/blog/how-to-stop-foreclosure-socal" className="text-[#0D5A58] underline">read our foreclosure guide</a>.</p>
+
+        <h2 className="font-display text-2xl font-normal text-gray-900 mt-10 mb-2">Your rights as a California homeowner</h2>
+        <p><strong className="font-medium text-gray-900">A single point of contact.</strong> Under the California Homeowner Bill of Rights, when you ask for a loan modification or other foreclosure prevention option, your servicer must assign a specific person or team who knows your file.</p>
+        <p><strong className="font-medium text-gray-900">Limits on dual tracking.</strong> California law restricts servicers from moving forward with a foreclosure while your complete loan modification application is under review.</p>
+        <p><strong className="font-medium text-gray-900">More time if you list your home.</strong> Since January 1, 2025, a California law known as AB 2424 postpones a scheduled foreclosure sale by 45 days, one time, if the trustee receives a signed listing agreement with a licensed California real estate broker at least five business days before the sale. The listing must be publicly marketed, and the agreement must be sent by certified or tracked mail. A signed purchase agreement can earn one more 45-day postponement.</p>
+
+        <h2 className="font-display text-2xl font-normal text-gray-900 mt-10 mb-2">How to spot a mortgage relief scam</h2>
+        <p>Homeowners who are behind on their mortgage are a top target for scams. Watch for these warning signs.</p>
+        <ul className="list-disc pl-6 space-y-2 my-4">
+          <li><strong className="font-medium text-gray-900">Upfront fees.</strong> No one in California, including attorneys and real estate agents, can charge you in advance for loan modification help.</li>
+          <li><strong className="font-medium text-gray-900">Unregistered consultants.</strong> Foreclosure consultants who offer to stop a foreclosure must register with the California Attorney General and post a $100,000 bond.</li>
+          <li><strong className="font-medium text-gray-900">Redirected payments.</strong> Being told to stop paying your mortgage, or to send payments to someone other than your servicer.</li>
+          <li><strong className="font-medium text-gray-900">Fake credentials.</strong> Offers of a forensic audit, or logos that look like a government seal but are slightly different.</li>
+          <li><strong className="font-medium text-gray-900">Signing over your deed.</strong> Never transfer title to a so-called foreclosure rescuer who promises you can rent the home and buy it back later.</li>
+        </ul>
+        <p>Report suspected loan modification scams to the California Department of Real Estate at 877-373-4542.</p>
+
+        <h2 className="font-display text-2xl font-normal text-gray-900 mt-10 mb-2">When selling your home is the right move</h2>
+        <p>If a modification will not make your payment affordable, or you do not want to stay, selling before a foreclosure sale can protect the equity you have built. Your options:</p>
+        <p><strong className="font-medium text-gray-900">List it.</strong> Listing usually brings the highest price if you have time, and under AB 2424 a listing can also earn a one-time 45-day postponement of a scheduled sale. Listing services through our partner are provided by Nathan Bernal, Condor Real Estate, DRE# 01408342.</p>
+        <p><strong className="font-medium text-gray-900">Sell as-is for cash.</strong> Faster and simpler when time is short or the home needs work. Compare what you actually walk away with, not just the price. <a href="/blog/fair-price-home" className="text-[#0D5A58] underline">How to know if you are getting a fair price.</a></p>
+        <p><strong className="font-medium text-gray-900">Short sale.</strong> If you owe more than the home is worth, your lender may agree to accept less than the full balance. This requires lender approval and can take time.</p>
+        <p><strong className="font-medium text-gray-900">Know your right to cancel.</strong> If a Notice of Default has been recorded and you sell your home to an investor, California&apos;s Home Equity Sales Contracts Act lets you cancel the contract until midnight of the fifth business day after you sign, or until 8 a.m. on the day of the trustee&apos;s sale, whichever comes first.</p>
+
+        <div className="bg-[#EBF4F4] border-l-4 border-[#0D5A58] rounded-xl p-6 my-8">
+          <h4 className="font-display text-xl text-[#0D5A58] mb-2">Talk it through before you decide.</h4>
+          <p className="text-gray-600 text-sm mb-4">Your servicer and a HUD-approved counselor are free and should be your first calls. If selling is on the table, we can show you a cash number and an estimated listing net side by side, with no obligation.</p>
+          <div className="flex gap-3 flex-wrap">
+            <a href={`tel:${SITE.phoneE164}`} className="bg-[#0D5A58] text-white text-sm font-medium px-5 py-2.5 rounded-lg hover:bg-[#0a4846] transition-colors">Call (714)916-2720</a>
+            <a href="/#quote" className="border border-[#0D5A58] text-[#0D5A58] text-sm font-medium px-5 py-2.5 rounded-lg hover:bg-[#EBF4F4] transition-colors">Get your home value</a>
+          </div>
+        </div>
+
+        <h2 className="font-display text-2xl font-normal text-gray-900 mt-10 mb-2">Frequently asked questions</h2>
+        <p><strong className="font-medium text-gray-900">Who do I call if I need help with my mortgage payments?</strong><br />Start with your mortgage servicer, using the number on your monthly statement. Then call a free HUD-approved housing counselor at (800) 569-4287. You should never have to pay anyone to help you avoid foreclosure.</p>
+        <p><strong className="font-medium text-gray-900">How many mortgage payments can you miss before foreclosure in California?</strong><br />Your servicer generally cannot start foreclosure until you are more than 120 days behind. California&apos;s Notice of Default and Notice of Sale periods then add at least three months and 20 days, so the earliest possible sale is roughly 230 days after you fall behind.</p>
+        <p><strong className="font-medium text-gray-900">Can I get help with my mortgage before I miss a payment?</strong><br />Yes. Call your servicer as soon as you know you cannot make a payment. Forbearance is available to homeowners facing a short-term hardship, not only to those already behind.</p>
+        <p><strong className="font-medium text-gray-900">Is it legal to charge an upfront fee for a loan modification in California?</strong><br />No. California law prohibits anyone, including attorneys, foreclosure consultants, and real estate agents, from collecting payment before all promised loan modification services are performed.</p>
+        <p><strong className="font-medium text-gray-900">Is there a California mortgage relief program right now?</strong><br />The California Mortgage Relief Program ended in 2025, and the CalAssist Mortgage Fund closed to new applications on November 3, 2026. Check CalHFA for new programs and ask a housing counselor about local help.</p>
+        <p><strong className="font-medium text-gray-900">Can I sell my house if I am behind on my mortgage?</strong><br />Yes. You can sell any time before the foreclosure sale, and the loan is paid off from the sale proceeds at closing. Listing with a licensed broker can also earn a one-time 45-day postponement of a scheduled sale under AB 2424.</p>
+
+        <p className="text-xs text-gray-400 mt-10 italic">This article is for informational purposes only and does not constitute legal, tax, or financial advice. Please consult a licensed California real estate attorney or a HUD-approved housing counselor regarding your specific situation. Open Market Offers operates under a licensed California real estate agent.</p>
+      </div>
+    ),
+  },
 };
 
 export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
