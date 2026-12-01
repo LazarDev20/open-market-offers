@@ -209,6 +209,16 @@ const posts = [
       "The median home sale in California takes 60 days from listing to close. When time is not on your side, that timeline is a problem. Here is what actually controls how fast your home sells in 2026 and what your real options are.",
     featured: false,
   },
+    {
+    slug: "help-with-mortgage-payments-california",
+    tag: "Foreclosure",
+    date: "December 1, 2026",
+    readTime: "8 min read",
+    title: "Help With Mortgage Payments in California: What to Do If You Can't Pay in 2026",
+    excerpt:
+      "Behind on your mortgage or about to be? Here is who to call first, every help option available in 2026, how long California law gives you, and how to spot a mortgage relief scam.",
+    featured: false,
+  },
 ];
 
 export default function BlogPage() {
